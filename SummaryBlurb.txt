@@ -1,0 +1,7 @@
+Some adopted methods involve the use of continuous sound to help improve focus. The theory behind it is that as your mind gets marinated in a particular sound frequency, it achieves a state called neural phase locking. Brain.fm is one such application that uses headphones to play a particular set of tones. 
+
+Other methods of focusing handle post-processing of data. After you do a particular task, feedback is given to help improve focus for future such events. Nervanix Clarity is a leading EEG Headset interface that follows this idea.
+
+A final method of focus improvement is with white noise or sound playing in the background in the form of music tracks or videos from Spotify or Youtube. In addition to focusing, these videos also cater to sleep and meditation as well. They are commonly used due to their ease of access. 
+
+Most current technologies either do not use EEG as data, do not help in real-time, or cater to a wide group instead of an individual. We aim to fix that. 
